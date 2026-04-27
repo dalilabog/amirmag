@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Database (исключаем личные данные из репозитория)
+movies.json
+
+# IDE
+.vscode/
+.idea/
